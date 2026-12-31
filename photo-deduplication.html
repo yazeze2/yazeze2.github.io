@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finding near-duplicate photos | Yohannes Azeze</title>
+<meta name="description" content="A burst of photos can capture one moment in slightly different ways. I built a Python tool that groups visually similar shots within a month so I can review them together.">
+<meta name="author" content="Yohannes Azeze">
+<meta name="theme-color" content="#f9f9f7">
+<meta name="referrer" content="no-referrer">
+<link rel="canonical" href="https://yazeze2.github.io/photo-deduplication.html">
+<meta property="og:url" content="https://yazeze2.github.io/photo-deduplication.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Yohannes Azeze">
+<meta property="og:title" content="Finding near-duplicate photos | Yohannes Azeze">
+<meta property="og:description" content="A burst of photos can capture one moment in slightly different ways. I built a Python tool that groups visually similar shots within a month so I can review them together.">
+<meta property="og:image" content="https://yazeze2.github.io/assets/social.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Yohannes Azeze, Senior Data Scientist">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/Geist.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "author": {"@type": "Person", "@id": "https://yazeze2.github.io/#person", "name": "Yohannes Azeze", "alternateName": "yazeze2", "url": "https://yazeze2.github.io/", "jobTitle": "Senior Data Scientist", "sameAs": ["https://github.com/yazeze2", "https://www.linkedin.com/in/yohannes-azeze-9184a070/"], "knowsAbout": ["Applied AI", "Machine learning", "Healthcare analytics", "Fraud analytics", "Risk modeling", "Retrieval-augmented generation", "Computer vision", "Signal processing"], "alumniOf": [{"@type": "CollegeOrUniversity", "name": "University of Illinois Chicago"}, {"@type": "CollegeOrUniversity", "name": "Illinois Institute of Technology"}]}, "url": "https://yazeze2.github.io/photo-deduplication.html", "headline": "Finding near-duplicate photos", "description": "A burst of photos can capture one moment in slightly different ways. I built a Python tool that groups visually similar shots within a month so I can review them together.", "about": {"@type": "SoftwareSourceCode", "name": "Finding near-duplicate photos", "codeRepository": "https://github.com/yazeze2/image-dedupe-embeddings-based"}}</script>
+<script src="assets/site.js" defer></script>
+
+</head>
+<body id="top" class="case-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="shell mast">
+<a href="index.html#overview" class="brand" aria-label="Yohannes Azeze home"><svg viewBox="0 0 59 38" class="mark" aria-hidden="true"><path fill="currentColor" d="M0 3h8l7.8 13L24 3h8L19.3 23v12h-7V23zM37 3h7.4L58 35h-8L40.5 11 31 35h-7.6z"/><circle cx="40.4" cy="31.4" r="3.8" fill="var(--blue)"/></svg></a>
+<nav class="nav" aria-label="Main" id="navigation"><a href="index.html#overview" data-section="overview">Overview</a><a href="index.html#projects" data-section="projects" aria-current="location">Projects</a><a href="index.html#experience" data-section="experience">Experience</a><a href="index.html#research" data-section="research">Research</a></nav>
+<div class="utilities"><a class="reach" href="#contact">Get in touch <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<button class="menu-toggle" aria-controls="navigation" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button></div>
+</div></header>
+<main id="main"><article class="shell study"><a class="back" href="index.html#projects"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12H4m7 7-7-7 7-7"/></svg> Selected projects</a>
+    <div class="study-hero"><div><p class="eyebrow">Computer vision</p><h1>Finding near-duplicate photos</h1><p class="lead">A burst of photos can capture one moment in slightly different ways. I built a Python tool that groups visually similar shots within a month so I can review them together.</p>
+    <div class="tags"><span class="tag">CLIP</span><span class="tag">PyTorch</span><span class="tag">Python</span></div></div>
+    <div class="cover photos"><img width="720" height="448" alt="Three overlapping prints of the same mountain scene at sunset" src="assets/photos.svg"></div></div>
+    <div class="byline"><a href="index.html#overview">Yohannes Azeze</a><span> / </span><a class="out" href="https://github.com/yazeze2/image-dedupe-embeddings-based" target="_blank" rel="noopener noreferrer"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.58.1.79-.25.79-.56v-2.16c-3.23.7-3.91-1.37-3.91-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.78 1.2 1.78 1.2 1.04 1.77 2.71 1.26 3.37.97.1-.75.4-1.26.73-1.55-2.58-.29-5.29-1.29-5.29-5.74 0-1.27.45-2.3 1.2-3.12-.12-.29-.52-1.47.12-3.07 0 0 .98-.31 3.2 1.19a11.16 11.16 0 0 1 5.84 0c2.22-1.5 3.19-1.19 3.19-1.19.65 1.6.24 2.78.12 3.07.74.82 1.19 1.85 1.19 3.12 0 4.46-2.72 5.44-5.3 5.73.42.36.79 1.07.79 2.16v3.18c0 .31.2.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg>GitHub repository<svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+    <section class="demo"><h2>When does a group split?</h2>
+<p>These three illustrative scores show how a photo can connect two others. Move the threshold to change which pairs qualify.</p>
+<div class="experiment">
+<div class="grouping" aria-hidden="true">
+<div class="sample"><i>A</i></div><div class="edge" id="ab"><span>0.97</span></div>
+<div class="sample"><i>B</i></div><div class="edge" id="bc"><span>0.96</span></div>
+<div class="sample"><i>C</i></div></div>
+<p class="note">A–B scores 0.97, B–C scores 0.96 and A–C scores 0.90.</p>
+<div class="slider-row"><label for="threshold">Similarity threshold</label><output class="mono" id="cutoff" for="threshold">0.95</output></div>
+<input type="range" min="0.91" max="0.99" step="0.01" value="0.95" id="threshold">
+<div class="ticks"><span>0.91</span><span>0.99</span></div>
+<p class="reading" id="group" aria-live="polite">A, B and C form one group. B connects the other two even though A and C fall below the threshold.</p></div></section>
+    <section class="method"><h2>How it works</h2><ol><li><span class="mono">01</span><strong>Encode</strong><p>CLIP converts each image into a vector with 512 values.</p></li><li><span class="mono">02</span><strong>Compare</strong><p>Cosine similarity scores every pair of normalized image vectors.</p></li><li><span class="mono">03</span><strong>Connect</strong><p>Union-find combines all pairs linked by scores at or above the threshold.</p></li><li><span class="mono">04</span><strong>Review</strong><p>The first image stays in place. Other group members move to a separate folder with a CSV log.</p></li></ol></section>
+    <section class="conclusion"><h2>What I learned from 22 photos</h2><p>At a threshold of 0.95, one recorded run found three groups and moved four files. A group tells me which photos to inspect. It can’t tell me which smile, expression or composition to keep.</p>
+<p>For a larger library, the size of the busiest month matters. Doubling the photo count quadruples the number of similarity scores. The tool moves files, so I use a fresh copy for each experiment.</p><div class="study-links"><a class="out" href="https://github.com/yazeze2/image-dedupe-embeddings-based/blob/main/notebooks/explore_end_to_end.ipynb" target="_blank" rel="noopener noreferrer">Recorded example<svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a class="out" href="https://github.com/yazeze2/image-dedupe-embeddings-based/blob/main/src/similarity.py" target="_blank" rel="noopener noreferrer">Grouping algorithm<svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></section>
+    <div class="next-study"><span class="mono">Next project</span><a href="local-llm-inference.html">Local LLM inference <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
+    </article></main>
+<footer id="contact"><div class="shell"><div class="contact-row">
+<div><p class="eyebrow">Contact</p><h2>Get in touch<span class="dot">.</span></h2><p>For questions about my projects or work in applied AI, message me on LinkedIn. I publish code on GitHub as @yazeze2.</p></div>
+<div class="socials"><a class="out" href="https://www.linkedin.com/in/yohannes-azeze-9184a070/" target="_blank" rel="noopener noreferrer"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M3 1h18a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2Zm1.4 8h3.2v10.5H4.4ZM6 4a1.87 1.87 0 1 0 0 3.74A1.87 1.87 0 0 0 6 4Zm4 5h3.1v1.45h.05A3.53 3.53 0 0 1 16.34 8.7c3.37 0 4 2.2 4 5.09v5.71h-3.28v-5.07c0-1.21-.03-2.79-1.7-2.79-1.7 0-2.02 1.33-2.02 2.7v5.16H10Z"/></svg>LinkedIn<svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a class="out" href="https://github.com/yazeze2" target="_blank" rel="noopener noreferrer"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.58.1.79-.25.79-.56v-2.16c-3.23.7-3.91-1.37-3.91-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.78 1.2 1.78 1.2 1.04 1.77 2.71 1.26 3.37.97.1-.75.4-1.26.73-1.55-2.58-.29-5.29-1.29-5.29-5.74 0-1.27.45-2.3 1.2-3.12-.12-.29-.52-1.47.12-3.07 0 0 .98-.31 3.2 1.19a11.16 11.16 0 0 1 5.84 0c2.22-1.5 3.19-1.19 3.19-1.19.65 1.6.24 2.78.12 3.07.74.82 1.19 1.85 1.19 3.12 0 4.46-2.72 5.44-5.3 5.73.42.36.79 1.07.79 2.16v3.18c0 .31.2.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg>GitHub<svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+</div><div class="signoff"><span>© 2026 Yohannes Azeze</span><a href="#top">Back to top <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V4M5 11l7-7 7 7"/></svg></a></div></div></footer>
+</body></html>
